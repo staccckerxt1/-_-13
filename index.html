@@ -1,1 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Физика Чернобыля — проект Николая Дядина</title>
+<style>
+  :root {
+    --dark: #1a1a2e;
+    --accent: #e94560;
+    --light: #f5f5f5;
+    --gray: #16213e;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--light);
+    color: var(--dark);
+    line-height: 1.6;
+  }
+  header {
+    background: var(--dark);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+  }
+  header h1 { font-size: 2.2em; margin-bottom: 10px; }
+  header p { color: #aaa; font-size: 1.1em; }
+  nav {
+    background: var(--gray);
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: 0.3s;
+  }
+  nav a:hover { background: var(--accent); }
+  section {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+  }
+  h2 {
+    color: var(--accent);
+    border-bottom: 3px solid var(--accent);
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+  }
+  h3 { margin: 20px 0 10px; color: var(--gray); }
+  .card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 15px 0;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  }
+  .timeline-item {
+    border-left: 4px solid var(--accent);
+    padding: 10px 20px;
+    margin: 15px 0;
+    background: white;
+    border-radius: 0 8px 8px 0;
+  }
+  .timeline-item strong { color: var(--accent); }
+  img { max-width: 100%; border-radius: 8px; margin: 10px 0; }
+  .highlight {
+    background: #fff3cd;
+    border-left: 5px solid #ffc107;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 5px;
+  }
+  footer {
+    background: var(--dark);
+    color: #aaa;
+    text-align: center;
+    padding: 30px;
+    margin-top: 50px;
+  }
+</style>
+</head>
+<body>
 
+<header>
+  <h1>Физика Чернобыля</h1>
+  <p>Анализ причин и хронология взрыва на 4-м энергоблоке ЧАЭС</p>
+  <p style="font-size:0.9em; margin-top:10px;">Индивидуальный проект ученика 9А класса Николая Дядина</p>
+</header>
+
+<nav>
+  <a href="#reaktor">Реактор</a>
+  <a href="#fizika">Физика</a>
+  <a href="#hronologiya">Хронология</a>
+  <a href="#vzryv">Взрыв</a>
+  <a href="#posledstviya">Последствия</a>
+  <a href="#vyvody">Выводы</a>
+</nav>
+
+<section id="reaktor">
+  <h2>1. Реактор РБМК-1000</h2>
+  <div class="card">
+    <p>РБМК-1000 — реактор большой мощности канальный. В его основе — графитовая кладка высотой 7 м и диаметром 11,8 м, в которой проделаны вертикальные каналы с топливом (ТВЭЛами).</p>
+    <p>Графит замедляет быстрые нейтроны, а вода в каналах охлаждает реактор и частично поглощает нейтроны.</p>
+  </div>
+</section>
+
+<section id="fizika">
+  <h2>2. Физика катастрофы</h2>
+  <div class="card">
+    <h3>Положительный паровой коэффициент</h3>
+    <p>Если воды в канале становится меньше (она превращается в пар), она перестаёт поглощать нейтроны. Нейтронов становится больше → реакция разгоняется → температура растёт → воды ещё меньше. Это положительная обратная связь.</p>
+  </div>
+  <div class="card">
+    <h3>«Концевой эффект»</h3>
+    <p>При вводе стержней защиты сверху графитовые вытеснители сначала вытесняют воду, а поглотитель ещё высоко. Это вызывает локальный скачок мощности.</p>
+  </div>
+  <div class="highlight">
+    <strong>Важно:</strong> в безопасных реакторах при потере воды реакция затухает, а в РБМК — разгонялась.
+  </div>
+</section>
+
+<section id="hronologiya">
+  <h2>3. Хронология аварии</h2>
+  <div class="timeline-item"><strong>01:23</strong> — начало эксперимента, закрытие СРК турбины №8.</div>
+  <div class="timeline-item"><strong>01:23:04</strong> — стержни СУЗ начинают опускаться.</div>
+  <div class="timeline-item"><strong>01:23:40</strong> — нажата кнопка АЗ-5.</div>
+  <div class
+
+
+="timeline-item"><strong>01:23:43</strong> — мощность резко растёт.</div>
+  <div class="timeline-item"><strong>01:23:45</strong> — тепловой взрыв.</div>
+  <div class="timeline-item"><strong>01:23:47</strong> — второй (водородный) взрыв.</div>
+</section>
+
+<section id="vzryv">
+  <h2>4. Почему АЗ-5 привела к взрыву</h2>
+  <div class="card">
+    <p>Кнопка АЗ-5 должна была заглушить реактор, но из-за «концевого эффекта» ввод стержней вызвал рост мощности. За доли секунды мощность превысила номинальную в десятки раз, топливо расплавилось, вода мгновенно превратилась в пар — произошёл тепловой взрыв, сорвавший 2000-тонную крышку реактора.</p>
+  </div>
+</section>
+
+<section id="posledstviya">
+  <h2>5. Последствия</h2>
+  <div class="card">
+    <p>Радиоактивное облако накрыло Украину, Беларусь, Россию и Европу. Была проведена эвакуация Припяти (около 49 тыс. человек). 31 человек погиб в первые дни, сотни тысяч участвовали в ликвидации.</p>
+  </div>
+</section>
+
+<section id="vyvody">
+  <h2>6. Выводы</h2>
+  <div class="card">
+    <p>Авария на ЧАЭС — пример того, как физические особенности реактора и человеческие ошибки могут привести к катастрофе. Изучение этой трагедии помогает делать современные технологии безопаснее.</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026, Николай Дядин, школа №645, Санкт-Петербург</p>
+  <p>Проект по физике «Физика Чернобыльской катастрофы»</p>
+</footer>
+
+</body>
+</html>
